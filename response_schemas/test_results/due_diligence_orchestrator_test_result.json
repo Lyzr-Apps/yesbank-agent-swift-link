@@ -1,0 +1,66 @@
+{
+  "agent_name": "Due Diligence Orchestrator",
+  "agent_id": "6985cb6747aded3354d15337",
+  "test_message": "Run complete due diligence for 'ABC Technologies Pvt Ltd' including all screening modules",
+  "expected_purpose": "Coordinates all sub-agents, aggregates risk scores using weighted formula, generates consolidated report with overall recommendation",
+  "timestamp": "2026-02-06T11:12:11.048840",
+  "is_valid_json": true,
+  "validation_errors": [
+    "Missing 'status' field",
+    "Missing 'result' field",
+    "Missing 'metadata' field (optional but recommended)"
+  ],
+  "actual_response": {
+    "company_name": "ABC Technologies Pvt Ltd",
+    "screening_date": "2023-10-17",
+    "overall_risk_score": 49,
+    "risk_level": "MEDIUM",
+    "overall_recommendation": "MANUAL_REVIEW",
+    "module_scores": {
+      "negative_list_screening": {
+        "score": 40,
+        "status": "REVIEW",
+        "key_findings": [
+          "Potential alignment with RBI restricted category"
+        ],
+        "recommendation": "Further analysis required to confirm alignment."
+      },
+      "director_due_diligence": {
+        "score": 20,
+        "status": "PASS",
+        "key_findings": [
+          "Directors verified, no defaulter records found"
+        ],
+        "recommendation": "No action required."
+      },
+      "legal_case_analysis": {
+        "score": 60,
+        "status": "REVIEW",
+        "key_findings": [
+          "Pending court case identified"
+        ],
+        "recommendation": "Monitor case status and assess impact."
+      },
+      "transaction_analysis": {
+        "score": 30,
+        "status": "PASS",
+        "key_findings": [
+          "Business model aligns with industry norms"
+        ],
+        "recommendation": "Proceed with caution."
+      },
+      "website_verification": {
+        "score": 15,
+        "status": "PASS",
+        "key_findings": [
+          "Website ownership verified"
+        ],
+        "recommendation": "No action required."
+      }
+    },
+    "critical_red_flags": [],
+    "summary": "The due diligence screening for ABC Technologies Pvt Ltd indicates a medium risk level, primarily due to a potential RBI alignment and a pending legal case. Director verification and website checks raise no concerns.",
+    "next_steps": "Perform a detailed review of the pending legal case impact and re-evaluate the alignment with RBI restricted categories. Evaluate any recent changes in company operations or management that might influence risk."
+  },
+  "raw_response": "{\n  \"company_name\": \"ABC Technologies Pvt Ltd\",\n  \"screening_date\": \"2023-10-17\",\n  \"overall_risk_score\": 49,\n  \"risk_level\": \"MEDIUM\",\n  \"overall_recommendation\": \"MANUAL_REVIEW\",\n  \"module_scores\": {\n    \"negative_list_screening\": {\n      \"score\": 40,\n      \"status\": \"REVIEW\",\n      \"key_findings\": [\"Potential alignment with RBI restricted category\"],\n      \"recommendation\": \"Further analysis required to confirm alignment.\"\n    },\n    \"director_due_diligence\": {\n      \"score\": 20,\n      \"status\": \"PASS\",\n      \"key_findings\": [\"Directors verified, no defaulter records found\"],\n      \"recommendation\": \"No action required.\"\n    },\n    \"legal_case_analysis\": {\n      \"score\": 60,\n      \"status\": \"REVIEW\",\n      \"key_findings\": [\"Pending court case identified\"],\n      \"recommendation\": \"Monitor case status and assess impact.\"\n    },\n    \"transaction_analysis\": {\n      \"score\": 30,\n      \"status\": \"PASS\",\n      \"key_findings\": [\"Business model aligns with industry norms\"],\n      \"recommendation\": \"Proceed with caution.\"\n    },\n    \"website_verification\": {\n      \"score\": 15,\n      \"status\": \"PASS\",\n      \"key_findings\": [\"Website ownership verified\"],\n      \"recommendation\": \"No action required.\"\n    }\n  },\n  \"critical_red_flags\": [],\n  \"summary\": \"The due diligence screening for ABC Technologies Pvt Ltd indicates a medium risk level, primarily due to a potential RBI alignment and a pending legal case. Director verification and website checks raise no concerns.\",\n  \"next_steps\": \"Perform a detailed review of the pending legal case impact and re-evaluate the alignment with RBI restricted categories. Evaluate any recent changes in company operations or management that might influence risk.\"\n}"
+}

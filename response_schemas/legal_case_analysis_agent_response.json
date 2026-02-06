@@ -1,0 +1,88 @@
+{
+  "agent_name": "Legal Case Analysis Agent",
+  "agent_id": "6985cafc8d83c3fa0d7acd63",
+  "agent_purpose": "legal_case_analysis",
+  "description": "Searches court cases, NCLT proceedings, regulatory notices, categorizes by severity, calculates litigation exposure",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "company_name": "string",
+      "total_cases": "number",
+      "cases_by_severity": {
+        "critical": "number",
+        "high": "number",
+        "medium": "number",
+        "low": "number"
+      },
+      "case_details": [
+        "any"
+      ],
+      "nclt_proceedings": [
+        "any"
+      ],
+      "regulatory_notices": [
+        "any"
+      ],
+      "litigation_exposure_amount": "number",
+      "overall_legal_risk_score": "number",
+      "risk_level": "string",
+      "recommendation": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "company_name": "XYZ Enterprises Limited",
+      "total_cases": 0,
+      "cases_by_severity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "case_details": [],
+      "nclt_proceedings": [],
+      "regulatory_notices": [],
+      "litigation_exposure_amount": 0,
+      "overall_legal_risk_score": 0,
+      "risk_level": "LOW",
+      "recommendation": "APPROVE"
+    },
+    "metadata": {
+      "agent_name": "Legal Case Analysis Agent",
+      "timestamp": "2023-11-01T10:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T11:09:12.494249",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "company_name": "XYZ Enterprises Limited",
+      "total_cases": 0,
+      "cases_by_severity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "case_details": [],
+      "nclt_proceedings": [],
+      "regulatory_notices": [],
+      "litigation_exposure_amount": 0,
+      "overall_legal_risk_score": 0,
+      "risk_level": "LOW",
+      "recommendation": "APPROVE"
+    },
+    "metadata": {
+      "agent_name": "Legal Case Analysis Agent",
+      "timestamp": "2023-11-01T10:00:00Z"
+    }
+  },
+  "test_passed": true
+}

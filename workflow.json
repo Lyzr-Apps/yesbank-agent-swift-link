@@ -1,0 +1,156 @@
+{
+  "workflow_name": "Yes Bank Corporate Merchant Onboarding Due Diligence",
+  "workflow_type": "manager_subagent",
+  "description": "Automates corporate merchant onboarding due diligence with 5 specialized screening agents orchestrated by a manager agent",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Company Name Input",
+      "nodeCategory": "input",
+      "position": {
+        "x": 100,
+        "y": 200
+      }
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Due Diligence Orchestrator",
+      "nodeCategory": "agent",
+      "agent_id": "6985cb6747aded3354d15337",
+      "agent_name": "Due Diligence Orchestrator",
+      "position": {
+        "x": 400,
+        "y": 200
+      }
+    },
+    {
+      "id": "negative_list_agent",
+      "type": "Agent",
+      "label": "Negative List Screening Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985cac64cec209cc47ec89c",
+      "agent_name": "Negative List Screening Agent",
+      "position": {
+        "x": 200,
+        "y": 400
+      }
+    },
+    {
+      "id": "director_dd_agent",
+      "type": "Agent",
+      "label": "Director Due Diligence Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985cadeb43bcfcb3dce21e0",
+      "agent_name": "Director Due Diligence Agent",
+      "position": {
+        "x": 350,
+        "y": 400
+      }
+    },
+    {
+      "id": "legal_case_agent",
+      "type": "Agent",
+      "label": "Legal Case Analysis Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985cafc8d83c3fa0d7acd63",
+      "agent_name": "Legal Case Analysis Agent",
+      "position": {
+        "x": 500,
+        "y": 400
+      }
+    },
+    {
+      "id": "transaction_agent",
+      "type": "Agent",
+      "label": "Transaction Analysis Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985cb20cb46d9b461745261",
+      "agent_name": "Transaction Analysis Agent",
+      "position": {
+        "x": 650,
+        "y": 400
+      }
+    },
+    {
+      "id": "website_agent",
+      "type": "Agent",
+      "label": "Website Verification Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985cb3fe9a37872d0e13240",
+      "agent_name": "Website Verification Agent",
+      "position": {
+        "x": 800,
+        "y": 400
+      }
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Consolidated Due Diligence Report",
+      "nodeCategory": "end",
+      "position": {
+        "x": 500,
+        "y": 600
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent",
+      "label": "Company Name"
+    },
+    {
+      "source": "manager_agent",
+      "target": "negative_list_agent",
+      "label": "Delegate Screening"
+    },
+    {
+      "source": "manager_agent",
+      "target": "director_dd_agent",
+      "label": "Delegate Screening"
+    },
+    {
+      "source": "manager_agent",
+      "target": "legal_case_agent",
+      "label": "Delegate Screening"
+    },
+    {
+      "source": "manager_agent",
+      "target": "transaction_agent",
+      "label": "Delegate Screening"
+    },
+    {
+      "source": "manager_agent",
+      "target": "website_agent",
+      "label": "Delegate Screening"
+    },
+    {
+      "source": "negative_list_agent",
+      "target": "output_node",
+      "label": "Results"
+    },
+    {
+      "source": "director_dd_agent",
+      "target": "output_node",
+      "label": "Results"
+    },
+    {
+      "source": "legal_case_agent",
+      "target": "output_node",
+      "label": "Results"
+    },
+    {
+      "source": "transaction_agent",
+      "target": "output_node",
+      "label": "Results"
+    },
+    {
+      "source": "website_agent",
+      "target": "output_node",
+      "label": "Results"
+    }
+  ]
+}

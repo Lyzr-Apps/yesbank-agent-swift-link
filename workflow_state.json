@@ -1,0 +1,58 @@
+{
+  "workflow_name": "Yes Bank Corporate Merchant Onboarding Due Diligence",
+  "workflow_type": "manager_subagent",
+  "created_at": "2026-02-06",
+  "agents": {
+    "manager": {
+      "agent_id": "6985cb6747aded3354d15337",
+      "name": "Due Diligence Orchestrator",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4o"
+    },
+    "sub_agents": [
+      {
+        "agent_id": "6985cac64cec209cc47ec89c",
+        "name": "Negative List Screening Agent",
+        "type": "sub_agent",
+        "provider": "Perplexity",
+        "model": "sonar-pro",
+        "purpose": "negative_list_screening"
+      },
+      {
+        "agent_id": "6985cadeb43bcfcb3dce21e0",
+        "name": "Director Due Diligence Agent",
+        "type": "sub_agent",
+        "provider": "Perplexity",
+        "model": "sonar-pro",
+        "purpose": "director_due_diligence"
+      },
+      {
+        "agent_id": "6985cafc8d83c3fa0d7acd63",
+        "name": "Legal Case Analysis Agent",
+        "type": "sub_agent",
+        "provider": "Perplexity",
+        "model": "sonar-pro",
+        "purpose": "legal_case_analysis"
+      },
+      {
+        "agent_id": "6985cb20cb46d9b461745261",
+        "name": "Transaction Analysis Agent",
+        "type": "sub_agent",
+        "provider": "Perplexity",
+        "model": "sonar-pro",
+        "purpose": "transaction_analysis"
+      },
+      {
+        "agent_id": "6985cb3fe9a37872d0e13240",
+        "name": "Website Verification Agent",
+        "type": "sub_agent",
+        "provider": "Perplexity",
+        "model": "sonar-pro",
+        "purpose": "website_verification"
+      }
+    ]
+  },
+  "total_agents": 6,
+  "status": "complete"
+}

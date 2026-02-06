@@ -1,0 +1,34 @@
+{
+  "agent_name": "Legal Case Analysis Agent",
+  "agent_id": "6985cafc8d83c3fa0d7acd63",
+  "test_message": "Analyze legal cases and litigation exposure for 'XYZ Enterprises Limited'",
+  "expected_purpose": "Searches eCourts/NCLT, screens DGGI/ED notices, validates GST disputes, categorizes cases by severity",
+  "timestamp": "2026-02-06T11:09:12.493669",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "company_name": "XYZ Enterprises Limited",
+      "total_cases": 0,
+      "cases_by_severity": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      },
+      "case_details": [],
+      "nclt_proceedings": [],
+      "regulatory_notices": [],
+      "litigation_exposure_amount": 0,
+      "overall_legal_risk_score": 0,
+      "risk_level": "LOW",
+      "recommendation": "APPROVE"
+    },
+    "metadata": {
+      "agent_name": "Legal Case Analysis Agent",
+      "timestamp": "2023-11-01T10:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"company_name\": \"XYZ Enterprises Limited\",\n    \"total_cases\": 0,\n    \"cases_by_severity\": {\n      \"critical\": 0,\n      \"high\": 0,\n      \"medium\": 0,\n      \"low\": 0\n    },\n    \"case_details\": [],\n    \"nclt_proceedings\": [],\n    \"regulatory_notices\": [],\n    \"litigation_exposure_amount\": 0,\n    \"overall_legal_risk_score\": 0,\n    \"risk_level\": \"LOW\",\n    \"recommendation\": \"APPROVE\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Legal Case Analysis Agent\",\n    \"timestamp\": \"2023-11-01T10:00:00Z\"\n  }\n}"
+}

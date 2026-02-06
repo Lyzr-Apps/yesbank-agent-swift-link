@@ -1,0 +1,48 @@
+{
+  "agent_name": "Director Due Diligence Agent",
+  "agent_id": "6985cadeb43bcfcb3dce21e0",
+  "test_message": "Perform director due diligence for 'ABC Technologies Pvt Ltd' including DIN validation and defaulter screening",
+  "expected_purpose": "Pulls director information from MCA data, validates DIN status, checks RBI defaulter/SEBI debarred lists, screens for fraud/insolvency",
+  "timestamp": "2026-02-06T11:09:09.011704",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "company_name": "ABC Technologies Pvt Ltd",
+      "directors": [
+        {
+          "name": "John Doe",
+          "din": "1234567",
+          "din_status": "ACTIVE",
+          "rbi_defaulter": false,
+          "sebi_debarred": false,
+          "negative_news": [],
+          "insolvency_cases": [],
+          "individual_risk_score": 10,
+          "evidence": []
+        },
+        {
+          "name": "Jane Smith",
+          "din": "7654321",
+          "din_status": "ACTIVE",
+          "rbi_defaulter": false,
+          "sebi_debarred": false,
+          "negative_news": [],
+          "insolvency_cases": [],
+          "individual_risk_score": 10,
+          "evidence": []
+        }
+      ],
+      "overall_director_risk_score": 20,
+      "risk_level": "LOW",
+      "red_flags": [],
+      "recommendation": "APPROVE"
+    },
+    "metadata": {
+      "agent_name": "Director Due Diligence Agent",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"company_name\": \"ABC Technologies Pvt Ltd\",\n    \"directors\": [\n      {\n        \"name\": \"John Doe\",\n        \"din\": \"1234567\",\n        \"din_status\": \"ACTIVE\",\n        \"rbi_defaulter\": false,\n        \"sebi_debarred\": false,\n        \"negative_news\": [],\n        \"insolvency_cases\": [],\n        \"individual_risk_score\": 10,\n        \"evidence\": []\n      },\n      {\n        \"name\": \"Jane Smith\",\n        \"din\": \"7654321\",\n        \"din_status\": \"ACTIVE\",\n        \"rbi_defaulter\": false,\n        \"sebi_debarred\": false,\n        \"negative_news\": [],\n        \"insolvency_cases\": [],\n        \"individual_risk_score\": 10,\n        \"evidence\": []\n      }\n    ],\n    \"overall_director_risk_score\": 20,\n    \"risk_level\": \"LOW\",\n    \"red_flags\": [],\n    \"recommendation\": \"APPROVE\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Director Due Diligence Agent\",\n    \"timestamp\": \"2023-10-04T12:00:00Z\"\n  }\n}"
+}

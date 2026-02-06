@@ -1,0 +1,87 @@
+{
+  "agent_name": "Website Verification Agent",
+  "agent_id": "6985cb3fe9a37872d0e13240",
+  "test_message": "Verify website and digital presence for company 'TechCorp India' with website techcorp.co.in",
+  "expected_purpose": "Verifies website live, validates T&C/Privacy Policy, checks WHOIS domain ownership, verifies SSL, validates app store listings",
+  "timestamp": "2026-02-06T11:09:28.168506",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "company_name": "TechCorp India",
+      "website_url": "http://techcorp.co.in",
+      "website_status": "LIVE",
+      "ssl_certificate": {
+        "valid": true,
+        "issuer": "Let's Encrypt",
+        "expiry_date": "2024-05-15",
+        "concerns": []
+      },
+      "terms_and_conditions": {
+        "present": true,
+        "url": "http://techcorp.co.in/terms-and-conditions",
+        "concerns": []
+      },
+      "privacy_policy": {
+        "present": true,
+        "url": "http://techcorp.co.in/privacy-policy",
+        "concerns": []
+      },
+      "domain_ownership": {
+        "whois_available": true,
+        "owner_name": "TechCorp India Pvt Ltd",
+        "matches_company": true,
+        "registration_date": "2020-01-21",
+        "concerns": []
+      },
+      "app_store_presence": {
+        "google_play": {
+          "found": true,
+          "app_name": "TechCorp App",
+          "publisher_matches": true,
+          "url": "https://play.google.com/store/apps/details?id=com.techcorp.app"
+        },
+        "apple_app_store": {
+          "found": true,
+          "app_name": "TechCorp App",
+          "publisher_matches": true,
+          "url": "https://apps.apple.com/us/app/techcorp-app/id123456789"
+        },
+        "apk_download_detected": false,
+        "concerns": []
+      },
+      "red_flags": [],
+      "overall_website_risk_score": 10,
+      "risk_level": "LOW",
+      "evidence": [
+        {
+          "source": "http://techcorp.co.in",
+          "finding": "Website is live and functional"
+        },
+        {
+          "source": "http://techcorp.co.in/terms-and-conditions",
+          "finding": "Terms and Conditions are present"
+        },
+        {
+          "source": "http://techcorp.co.in/privacy-policy",
+          "finding": "Privacy Policy is present"
+        },
+        {
+          "source": "WHOIS lookup",
+          "finding": "Domain ownership is verified and matches company name"
+        },
+        {
+          "source": "SSL Certificate Info",
+          "finding": "SSL certificate is valid and issued by Let's Encrypt"
+        }
+      ],
+      "recommendation": "APPROVE"
+    },
+    "metadata": {
+      "agent_name": "Website Verification Agent",
+      "timestamp": "2023-10-05T10:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"company_name\": \"TechCorp India\",\n    \"website_url\": \"http://techcorp.co.in\",\n    \"website_status\": \"LIVE\",\n    \"ssl_certificate\": {\n      \"valid\": true,\n      \"issuer\": \"Let's Encrypt\",\n      \"expiry_date\": \"2024-05-15\",\n      \"concerns\": []\n    },\n    \"terms_and_conditions\": {\n      \"present\": true,\n      \"url\": \"http://techcorp.co.in/terms-and-conditions\",\n      \"concerns\": []\n    },\n    \"privacy_policy\": {\n      \"present\": true,\n      \"url\": \"http://techcorp.co.in/privacy-policy\",\n      \"concerns\": []\n    },\n    \"domain_ownership\": {\n      \"whois_available\": true,\n      \"owner_name\": \"TechCorp India Pvt Ltd\",\n      \"matches_company\": true,\n      \"registration_date\": \"2020-01-21\",\n      \"concerns\": []\n    },\n    \"app_store_presence\": {\n      \"google_play\": {\n        \"found\": true,\n        \"app_name\": \"TechCorp App\",\n        \"publisher_matches\": true,\n        \"url\": \"https://play.google.com/store/apps/details?id=com.techcorp.app\"\n      },\n      \"apple_app_store\": {\n        \"found\": true,\n        \"app_name\": \"TechCorp App\",\n        \"publisher_matches\": true,\n        \"url\": \"https://apps.apple.com/us/app/techcorp-app/id123456789\"\n      },\n      \"apk_download_detected\": false,\n      \"concerns\": []\n    },\n    \"red_flags\": [],\n    \"overall_website_risk_score\": 10,\n    \"risk_level\": \"LOW\",\n    \"evidence\": [\n      {\"source\": \"http://techcorp.co.in\", \"finding\": \"Website is live and functional\"},\n      {\"source\": \"http://techcorp.co.in/terms-and-conditions\", \"finding\": \"Terms and Conditions are present\"},\n      {\"source\": \"http://techcorp.co.in/privacy-policy\", \"finding\": \"Privacy Policy is present\"},\n      {\"source\": \"WHOIS lookup\", \"finding\": \"Domain ownership is verified and matches company name\"},\n      {\"source\": \"SSL Certificate Info\", \"finding\": \"SSL certificate is valid and issued by Let's Encrypt\"}\n    ],\n    \"recommendation\": \"APPROVE\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Website Verification Agent\",\n    \"timestamp\": \"2023-10-05T10:00:00Z\"\n  }\n}"
+}

@@ -1,0 +1,151 @@
+{
+  "agent_name": "Due Diligence Orchestrator",
+  "agent_id": "6985cb6747aded3354d15337",
+  "agent_purpose": "manager",
+  "description": "Manager agent that coordinates all five screening sub-agents and generates consolidated due diligence report",
+  "response_schema": {
+    "company_name": "string",
+    "screening_date": "string",
+    "overall_risk_score": "number",
+    "risk_level": "string",
+    "overall_recommendation": "string",
+    "module_scores": {
+      "negative_list_screening": {
+        "score": "number",
+        "status": "string",
+        "key_findings": [
+          "any"
+        ],
+        "recommendation": "string"
+      },
+      "director_due_diligence": {
+        "score": "number",
+        "status": "string",
+        "key_findings": [
+          "string"
+        ],
+        "recommendation": "string"
+      },
+      "legal_case_analysis": {
+        "score": "number",
+        "status": "string",
+        "key_findings": [
+          "any"
+        ],
+        "recommendation": "string"
+      },
+      "transaction_analysis": {
+        "score": "number",
+        "status": "string",
+        "key_findings": [
+          "any"
+        ],
+        "recommendation": "string"
+      },
+      "website_verification": {
+        "score": "number",
+        "status": "string",
+        "key_findings": [
+          "any"
+        ],
+        "recommendation": "string"
+      }
+    },
+    "critical_red_flags": [
+      "any"
+    ],
+    "summary": "string",
+    "next_steps": "string"
+  },
+  "example_response": {
+    "company_name": "Example Corp",
+    "screening_date": "2023-10-11",
+    "overall_risk_score": 47,
+    "risk_level": "MEDIUM",
+    "overall_recommendation": "MANUAL_REVIEW",
+    "module_scores": {
+      "negative_list_screening": {
+        "score": 18,
+        "status": "PASS",
+        "key_findings": [],
+        "recommendation": "No restrictions found in RBI list"
+      },
+      "director_due_diligence": {
+        "score": 12,
+        "status": "REVIEW",
+        "key_findings": [
+          "Director has a history of non-compliance"
+        ],
+        "recommendation": "Further investigation required into director's history"
+      },
+      "legal_case_analysis": {
+        "score": 8,
+        "status": "PASS",
+        "key_findings": [],
+        "recommendation": "No significant legal cases found"
+      },
+      "transaction_analysis": {
+        "score": 5,
+        "status": "PASS",
+        "key_findings": [],
+        "recommendation": "Transaction flow appears standard"
+      },
+      "website_verification": {
+        "score": 4,
+        "status": "PASS",
+        "key_findings": [],
+        "recommendation": "Website verified and active"
+      }
+    },
+    "critical_red_flags": [],
+    "summary": "The due diligence screening for Example Corp indicates a medium risk level primarily due to director-related issues requiring further review.",
+    "next_steps": "Conduct a detailed review of the director's compliance history and assess any potential risks associated with the director's involvement in the business."
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T11:12:28.646244",
+  "test_message_used": "Process this request and coordinate sub-agents",
+  "actual_test_response": {
+    "company_name": "Example Corp",
+    "screening_date": "2023-10-11",
+    "overall_risk_score": 47,
+    "risk_level": "MEDIUM",
+    "overall_recommendation": "MANUAL_REVIEW",
+    "module_scores": {
+      "negative_list_screening": {
+        "score": 18,
+        "status": "PASS",
+        "key_findings": [],
+        "recommendation": "No restrictions found in RBI list"
+      },
+      "director_due_diligence": {
+        "score": 12,
+        "status": "REVIEW",
+        "key_findings": [
+          "Director has a history of non-compliance"
+        ],
+        "recommendation": "Further investigation required into director's history"
+      },
+      "legal_case_analysis": {
+        "score": 8,
+        "status": "PASS",
+        "key_findings": [],
+        "recommendation": "No significant legal cases found"
+      },
+      "transaction_analysis": {
+        "score": 5,
+        "status": "PASS",
+        "key_findings": [],
+        "recommendation": "Transaction flow appears standard"
+      },
+      "website_verification": {
+        "score": 4,
+        "status": "PASS",
+        "key_findings": [],
+        "recommendation": "Website verified and active"
+      }
+    },
+    "critical_red_flags": [],
+    "summary": "The due diligence screening for Example Corp indicates a medium risk level primarily due to director-related issues requiring further review.",
+    "next_steps": "Conduct a detailed review of the director's compliance history and assess any potential risks associated with the director's involvement in the business."
+  }
+}

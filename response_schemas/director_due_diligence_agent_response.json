@@ -1,0 +1,121 @@
+{
+  "agent_name": "Director Due Diligence Agent",
+  "agent_id": "6985cadeb43bcfcb3dce21e0",
+  "agent_purpose": "director_due_diligence",
+  "description": "Verifies director information, validates DIN status, screens against defaulter lists, generates director risk profiles",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "company_name": "string",
+      "directors": [
+        {
+          "name": "string",
+          "din": "string",
+          "din_status": "string",
+          "rbi_defaulter": "boolean",
+          "sebi_debarred": "boolean",
+          "negative_news": [
+            "any"
+          ],
+          "insolvency_cases": [
+            "any"
+          ],
+          "individual_risk_score": "number",
+          "evidence": [
+            "any"
+          ]
+        }
+      ],
+      "overall_director_risk_score": "number",
+      "risk_level": "string",
+      "red_flags": [
+        "any"
+      ],
+      "recommendation": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "company_name": "ABC Technologies Pvt Ltd",
+      "directors": [
+        {
+          "name": "John Doe",
+          "din": "1234567",
+          "din_status": "ACTIVE",
+          "rbi_defaulter": false,
+          "sebi_debarred": false,
+          "negative_news": [],
+          "insolvency_cases": [],
+          "individual_risk_score": 10,
+          "evidence": []
+        },
+        {
+          "name": "Jane Smith",
+          "din": "7654321",
+          "din_status": "ACTIVE",
+          "rbi_defaulter": false,
+          "sebi_debarred": false,
+          "negative_news": [],
+          "insolvency_cases": [],
+          "individual_risk_score": 10,
+          "evidence": []
+        }
+      ],
+      "overall_director_risk_score": 20,
+      "risk_level": "LOW",
+      "red_flags": [],
+      "recommendation": "APPROVE"
+    },
+    "metadata": {
+      "agent_name": "Director Due Diligence Agent",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T11:09:09.012324",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "company_name": "ABC Technologies Pvt Ltd",
+      "directors": [
+        {
+          "name": "John Doe",
+          "din": "1234567",
+          "din_status": "ACTIVE",
+          "rbi_defaulter": false,
+          "sebi_debarred": false,
+          "negative_news": [],
+          "insolvency_cases": [],
+          "individual_risk_score": 10,
+          "evidence": []
+        },
+        {
+          "name": "Jane Smith",
+          "din": "7654321",
+          "din_status": "ACTIVE",
+          "rbi_defaulter": false,
+          "sebi_debarred": false,
+          "negative_news": [],
+          "insolvency_cases": [],
+          "individual_risk_score": 10,
+          "evidence": []
+        }
+      ],
+      "overall_director_risk_score": 20,
+      "risk_level": "LOW",
+      "red_flags": [],
+      "recommendation": "APPROVE"
+    },
+    "metadata": {
+      "agent_name": "Director Due Diligence Agent",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}

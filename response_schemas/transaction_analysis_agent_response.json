@@ -1,0 +1,137 @@
+{
+  "agent_name": "Transaction Analysis Agent",
+  "agent_id": "6985cb20cb46d9b461745261",
+  "agent_purpose": "transaction_analysis",
+  "description": "Validates business model, analyzes payment flows, detects aggregator patterns, validates turnover alignment",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "company_name": "string",
+      "business_model": "string",
+      "pass_through_entity": "boolean",
+      "aggregator_pattern_detected": "boolean",
+      "wallet_fund_holding": "boolean",
+      "multiple_unrelated_businesses": "boolean",
+      "payment_flow_analysis": {
+        "payment_gateway": "string",
+        "flow_description": "string",
+        "third_party_involvement": "boolean",
+        "concerns": [
+          "string"
+        ]
+      },
+      "turnover_validation": {
+        "projected_monthly_throughput": "string",
+        "gst_reported_turnover": "string",
+        "variance_percentage": "number",
+        "validation_status": "string"
+      },
+      "red_flags": [
+        "string"
+      ],
+      "overall_transaction_risk_score": "number",
+      "risk_level": "string",
+      "evidence": [
+        {
+          "source": "string",
+          "finding": "string"
+        }
+      ],
+      "recommendation": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "company_name": "PayGate Solutions Private Limited",
+      "business_model": "AGGREGATOR",
+      "pass_through_entity": true,
+      "aggregator_pattern_detected": true,
+      "wallet_fund_holding": false,
+      "multiple_unrelated_businesses": true,
+      "payment_flow_analysis": {
+        "payment_gateway": "PayGate",
+        "flow_description": "The payment flow involves third-party payment processing, where transactions are routed through their gateway to various merchants.",
+        "third_party_involvement": true,
+        "concerns": [
+          "Possible pass-through entity status",
+          "Aggregator pattern detected"
+        ]
+      },
+      "turnover_validation": {
+        "projected_monthly_throughput": "2500000",
+        "gst_reported_turnover": "3000000",
+        "variance_percentage": 16.67,
+        "validation_status": "MINOR_VARIANCE"
+      },
+      "red_flags": [
+        "Pass-through entity indicators",
+        "Aggregator structure complexity"
+      ],
+      "overall_transaction_risk_score": 65,
+      "risk_level": "HIGH",
+      "evidence": [
+        {
+          "source": "http://paygate.in",
+          "finding": "Identified as a payment aggregator working with multiple merchants and third-party services."
+        }
+      ],
+      "recommendation": "MANUAL_REVIEW"
+    },
+    "metadata": {
+      "agent_name": "Transaction Analysis Agent",
+      "timestamp": "2023-10-10T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T11:09:19.029615",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "company_name": "PayGate Solutions Private Limited",
+      "business_model": "AGGREGATOR",
+      "pass_through_entity": true,
+      "aggregator_pattern_detected": true,
+      "wallet_fund_holding": false,
+      "multiple_unrelated_businesses": true,
+      "payment_flow_analysis": {
+        "payment_gateway": "PayGate",
+        "flow_description": "The payment flow involves third-party payment processing, where transactions are routed through their gateway to various merchants.",
+        "third_party_involvement": true,
+        "concerns": [
+          "Possible pass-through entity status",
+          "Aggregator pattern detected"
+        ]
+      },
+      "turnover_validation": {
+        "projected_monthly_throughput": "2500000",
+        "gst_reported_turnover": "3000000",
+        "variance_percentage": 16.67,
+        "validation_status": "MINOR_VARIANCE"
+      },
+      "red_flags": [
+        "Pass-through entity indicators",
+        "Aggregator structure complexity"
+      ],
+      "overall_transaction_risk_score": 65,
+      "risk_level": "HIGH",
+      "evidence": [
+        {
+          "source": "http://paygate.in",
+          "finding": "Identified as a payment aggregator working with multiple merchants and third-party services."
+        }
+      ],
+      "recommendation": "MANUAL_REVIEW"
+    },
+    "metadata": {
+      "agent_name": "Transaction Analysis Agent",
+      "timestamp": "2023-10-10T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}

@@ -1,0 +1,41 @@
+{
+  "agent_name": "Negative List Screening Agent",
+  "agent_id": "6985cac64cec209cc47ec89c",
+  "test_message": "Screen the company 'QuickLoan Finance Private Limited' against RBI negative lists and restricted categories",
+  "expected_purpose": "Screens company against RBI restricted categories (gambling/crypto/MLM/firearms/adult services), validates MCC codes, generates risk score 0-100",
+  "timestamp": "2026-02-06T11:09:03.067773",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "company_name": "QuickLoan Finance Private Limited",
+      "risk_score": 75,
+      "risk_level": "HIGH",
+      "negative_list_matches": [
+        "unlicensed lending"
+      ],
+      "business_category": "Financial Services",
+      "mcc_code_suggested": "6011",
+      "prohibited_activities_detected": [
+        "unlicensed lending apps"
+      ],
+      "evidence": [
+        {
+          "source": "https://www.rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx?id=8991",
+          "finding": "Warnings issued by RBI regarding unlicensed NBFC operations."
+        },
+        {
+          "source": "https://www.consumerforum.in",
+          "finding": "Complaints against QuickLoan Finance regarding predatory lending practices."
+        }
+      ],
+      "recommendation": "REJECT"
+    },
+    "metadata": {
+      "agent_name": "Negative List Screening Agent",
+      "timestamp": "2023-10-10T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"company_name\": \"QuickLoan Finance Private Limited\",\n    \"risk_score\": 75,\n    \"risk_level\": \"HIGH\",\n    \"negative_list_matches\": [\"unlicensed lending\"],\n    \"business_category\": \"Financial Services\",\n    \"mcc_code_suggested\": \"6011\",\n    \"prohibited_activities_detected\": [\"unlicensed lending apps\"],\n    \"evidence\": [\n      {\n        \"source\": \"https://www.rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx?id=8991\",\n        \"finding\": \"Warnings issued by RBI regarding unlicensed NBFC operations.\"\n      },\n      {\n        \"source\": \"https://www.consumerforum.in\",\n        \"finding\": \"Complaints against QuickLoan Finance regarding predatory lending practices.\"\n      }\n    ],\n    \"recommendation\": \"REJECT\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Negative List Screening Agent\",\n    \"timestamp\": \"2023-10-10T12:00:00Z\"\n  }\n}"
+}
